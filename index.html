@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Zap Social App</title>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="login" class="page zap2">
+<label> First name: </label>
+<input type="text" placeholder="first name">
+
+<label> Last name: </label>
+<input type="text" placeholder="last name">
+
+<label> E-mail: </label>
+<input type="e-mail" placeholder="@gmail.com">
+
+<label> Country: </label>
+<input type="text" placeholder="current country">
+
+<label> Phone No: </label>
+<input type="number" placeholder="Number"> 
+
+<label> Password: </label>
+<input type="password" id="pass1" placeholder="password">
+
+<label> Confirm password: </label>
+<input type="password" id="pass2" placeholder="password must match each other">
+
+<button style="width:100px; height:50px; justify-content:center; align-items:center;" onclick="checkPassword()"> SIGN IN </button>
+</div>
+
+<div id="upload" class="page zap3">
+  <div class="upload-circle" onclick="selectImage()">
+   <span id="plusSign">+</span>
+  </div>
+  <input type="file" id="imageInput" accept="image/*" style="display:none;">
+  <h2 style="font-family: sans-serif; margin: 0;">Login</h2>
+</div>
+
+<div id="home" class="page">
+  <div class="zap1">
+   <span> Home🏠 </span>
+   <span> Search🔎 </span>
+   <span> Friends😎 </span>
+   <span> Add friends🫂</span>
+   <span> Reels 💃🕺 </span>
+   <span onclick="showPage('more')"> More... </span>
+  </div>
+</div>
+
+<div id="more" class="page zap4">
+<input type="file" id="zapFileInput" accept="image/*">
+<h2 id="userNameDisplay">User Name</h2>
+<div> Groups </div>
+<div> Pages 📄📄</div>
+<div> Events 🕒🕓</div>
+<div> Settings ⚙️⚙️</div>
+<div> Account👤 </div>
+<div> Logout 👋👋</div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
